@@ -1,0 +1,18 @@
+h1, h2, h3 {
+ font-family: "Trebuchet MS", "Lucida Grande", Tahoma, sans-serif;
+}
+body {
+ font-family: Georgia, Cambria, "Times New Roman", serif;
+}
+
+/* Exercise 4.5 - Attribute selectors
+   Buoc 2: [title]            -> moi phan tu co thuoc tinh title
+   Buoc 3: [title="Calgary"]  -> title bang chinh xac "Calgary"
+   Buoc 4: [title*="Calgary"] -> title chua chuoi "Calgary"
+   Buoc 5 (ket qua cuoi): [title^="Calgary"] -> title bat dau bang "Calgary" */
+[title^="Calgary"] {
+  cursor: help;
+  text-decoration: none;
+  padding-bottom: 3px;
+  border-bottom: 2px dotted blue;
+}

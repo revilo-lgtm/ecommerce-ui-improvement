@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS cơ bản – Lab 04 | Lê Văn Anh Tài</title>
+  <link rel="stylesheet" href="css/portfolio.css">
+</head>
+<body>
+<header class="hero">
+  <div class="container">
+    <div class="avatar" aria-label="Ảnh đại diện">AT</div>
+    <div>
+      <h1>Lê Văn Anh Tài</h1>
+      <p>Portfolio thực hành CSS cơ bản (Lab 04 – Introduction to CSS) · môn Phát triển ứng dụng thương mại điện tử.</p>
+      <span class="badge">MSSV: 88242020351</span>
+      <span class="badge">Lớp học phần: 26C3INF50902701</span><br>
+      <a class="btn" href="#exercises">Xem các Exercise</a>
+      <a class="btn ghost" href="https://github.com/revilo-lgtm" target="_blank" rel="noopener">GitHub cá nhân</a>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <section class="panel" id="info">
+    <h2>Thông tin sinh viên</h2>
+    <dl class="info-grid">
+      <div><dt>Họ và tên</dt><dd>Lê Văn Anh Tài</dd></div>
+      <div><dt>Mã số sinh viên</dt><dd>88242020351</dd></div>
+      <div><dt>Lớp học phần</dt><dd>26C3INF50902701</dd></div>
+      <div><dt>GitHub cá nhân</dt><dd><a href="https://github.com/revilo-lgtm" target="_blank" rel="noopener">github.com/revilo-lgtm</a></dd></div>
+    </dl>
+  </section>
+
+  <section class="panel" id="about">
+    <h2>Giới thiệu bài thực hành</h2>
+    <p>Lab 04 giúp sinh viên làm quen với CSS: ba cách thêm style vào HTML (inline, embedded, external), các bộ chọn để chọn đúng phần tử cần định dạng và mô hình hộp (box model). Qua 13 Exercise, sinh viên thấy cùng một nội dung HTML nhưng khi đổi màu sắc, khoảng cách, phông chữ thì trang dễ đọc và gọn gàng hơn nhiều. Với website thương mại điện tử, giao diện còn ảnh hưởng đến việc khách có tin tưởng và mua hàng hay không.</p>
+  </section>
+
+  <section class="panel" id="exercises">
+    <h2>Danh sách Exercise</h2>
+    <p><a href="Lab04/index.html">→ Xem trang tổng hợp Lab 04</a></p>
+      <div class="group">
+        <h3>Exercise 4.1 – 4.3</h3>
+        <p class="sub">Adding Styles, Embedded Style Sheets, External Style Sheets</p>
+        <div class="cards">
+        <a class="card" href="Lab04/Exercise01/lab04-exercise01.html">
+          <strong>Exercise 4.1 – Adding Styles</strong>
+          <span>Dùng inline style (thuộc tính style) để đổi màu chữ và màu nền của thẻ h1.</span>
+        </a>
+        <a class="card" href="Lab04/Exercise02/lab04-exercise02.html">
+          <strong>Exercise 4.2 – Embedded Style Sheets</strong>
+          <span>Khai báo CSS trong thẻ style ở phần head; quan sát cascade: inline style ghi đè embedded style.</span>
+        </a>
+        <a class="card" href="Lab04/Exercise03/lab04-exercise03.html">
+          <strong>Exercise 4.3 – External Style Sheets</strong>
+          <span>Tách CSS ra file lab04-exercise03.css và liên kết bằng thẻ link.</span>
+        </a>
+        </div>
+      </div>
+      <div class="group">
+        <h3>Exercise 4.4 – 4.7</h3>
+        <p class="sub">CSS Selectors</p>
+        <div class="cards">
+        <a class="card" href="Lab04/Exercise04/lab04-exercise04.html">
+          <strong>Exercise 4.4 – Element, Class, and ID Selectors</strong>
+          <span>Dùng bộ chọn phần tử, class (.first) và id (h3#reviews).</span>
+        </a>
+        <a class="card" href="Lab04/Exercise05/lab04-exercise05.html">
+          <strong>Exercise 4.5 – Attribute Selectors</strong>
+          <span>Chọn phần tử theo thuộc tính title: [title], =, *=, ^=.</span>
+        </a>
+        <a class="card" href="Lab04/Exercise06/lab04-exercise06.html">
+          <strong>Exercise 4.6 – Pseudo Selectors and Lists</strong>
+          <span>Định dạng a:link, a:visited, a:hover và biến danh sách thành thanh điều hướng ngang.</span>
+        </a>
+        <a class="card" href="Lab04/Exercise07/lab04-exercise07.html">
+          <strong>Exercise 4.7 – Contextual Selectors</strong>
+          <span>Bộ chọn hậu duệ, con trực tiếp (>), liền kề (+) và anh em (~).</span>
+        </a>
+        </div>
+      </div>
+      <div class="group">
+        <h3>Exercise 4.8 – 4.10</h3>
+        <p class="sub">CSS Cascade, Box Model, Background Style</p>
+        <div class="cards">
+        <a class="card" href="Lab04/Exercise08/lab04-exercise08.html">
+          <strong>Exercise 4.8 – CSS Cascade</strong>
+          <span>Thứ tự ưu tiên: element < class < id và quy tắc kế thừa.</span>
+        </a>
+        <a class="card" href="Lab04/Exercise09/lab04-exercise09.html">
+          <strong>Exercise 4.9 – Borders, Margins, and Padding</strong>
+          <span>CSS reset, margin, padding, border và hiện tượng margin collapsing.</span>
+        </a>
+        <a class="card" href="Lab04/Exercise10/lab04-exercise10.html">
+          <strong>Exercise 4.10 – Background Style</strong>
+          <span>Màu nền, bo góc, background-position và sprite ảnh glyphicons.</span>
+        </a>
+        </div>
+      </div>
+      <div class="group">
+        <h3>Exercise 4.11 – 4.13</h3>
+        <p class="sub">CSS Font Sizes, CSS Fonts, CSS Paragraphs</p>
+        <div class="cards">
+        <a class="card" href="Lab04/Exercise11/lab04-exercise11.html">
+          <strong>Exercise 4.11 – CSS Font Sizes</strong>
+          <span>Đặt cỡ chữ bằng %, px và rem; chữ tương đối so với cỡ gốc.</span>
+        </a>
+        <a class="card" href="Lab04/Exercise12/lab04-exercise12.html">
+          <strong>Exercise 4.12 – CSS Fonts</strong>
+          <span>Nhúng Google Fonts (Lobster, Lato) bằng thẻ link.</span>
+        </a>
+        <a class="card" href="Lab04/Exercise13/lab04-exercise13.html">
+          <strong>Exercise 4.13 – CSS Paragraphs</strong>
+          <span>Căn lề, thụt đầu dòng, line-height, text-transform, letter-spacing, text-shadow.</span>
+        </a>
+        </div>
+      </div>
+  </section>
+
+  <section class="panel" id="learned">
+    <h2>Kiến thức và kỹ năng đã học</h2>
+    <ul class="skills">
+      <li><strong>Ba cách thêm CSS.</strong> Inline style áp dụng nhanh cho một thẻ nhưng khó bảo trì; embedded gọn cho một trang; external là cách chuẩn vì dùng chung cho nhiều trang.</li>
+      <li><strong>Bộ chọn (selector).</strong> Chọn theo thẻ, class, id, thuộc tính, trạng thái (:hover, :visited) và theo vị trí trong cây HTML (con cháu, liền kề, anh em).</li>
+      <li><strong>Cascade và specificity.</strong> Khi nhiều quy tắc cùng áp dụng, trình duyệt chọn theo độ cụ thể (id &gt; class &gt; thẻ) rồi đến thứ tự xuất hiện; vì vậy inline style luôn thắng embedded.</li>
+      <li><strong>Box model.</strong> Mỗi phần tử gồm content, padding, border, margin; dùng CSS reset để bỏ khoảng cách mặc định và kiểm soát chính xác bố cục.</li>
+      <li><strong>Nền và ảnh nền.</strong> Đặt màu, bo góc, ảnh nền và dùng background-position với sprite để gom nhiều biểu tượng vào một ảnh, giúp tải trang nhanh hơn.</li>
+      <li><strong>Chữ và đoạn văn.</strong> Chọn font, đặt cỡ chữ tương đối bằng rem, nhúng Google Fonts, căn lề, thụt đầu dòng, giãn dòng, giãn chữ và đổ bóng chữ.</li>
+    </ul>
+  </section>
+
+  <section class="panel reflection" id="review">
+    <h2>Tự đánh giá sau khi hoàn thành</h2>
+    <p>Sau Lab 04, sinh viên nắm được ba cách thêm CSS vào HTML, các bộ chọn thường dùng và cách tính khoảng cách bằng box model. Exercise 4.8 (cascade, specificity) giúp sinh viên hiểu vì sao có quy tắc viết rồi mà giao diện không đổi: id và inline style được ưu tiên hơn class và phần tử. Exercise 4.10 (background-position, sprite) khó hơn các bài còn lại vì phải dùng toạ độ âm.</p>
+    <p>Với website thương mại điện tử, sinh viên có thể dùng CSS để làm thẻ sản phẩm, menu có hiệu ứng hover, nút mua hàng và khu vực đánh giá cho đồng nhất. Phần chưa vững là bố cục Flexbox/Grid và responsive, sinh viên sẽ học thêm.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p>© 2026 Lê Văn Anh Tài – 88242020351 · Môn Phát triển ứng dụng TMĐT (26C3INF50902701) · <a href="https://github.com/revilo-lgtm/revilo-lgtm.github.io" target="_blank" rel="noopener">Mã nguồn trên GitHub</a></p>
+  </div>
+</footer>
+</body>
+</html>

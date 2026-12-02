@@ -1,0 +1,21 @@
+body {
+  font-weight: bold;
+  color: red;
+}
+
+/* Exercise 4.8 - Buoc 2: element selector */
+div {
+  font-weight: normal;
+  color: magenta;
+}
+p {
+  color: green;
+}
+/* Buoc 3: class > element, id > class (specificity) */
+.last {
+  color: blue;
+}
+#verylast {
+  color: orange;
+  font-size: 16pt;
+}

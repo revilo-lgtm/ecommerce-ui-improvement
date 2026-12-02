@@ -1,0 +1,130 @@
+/* ===== Portfolio CSS – Lab 04 (Introduction to CSS) ===== */
+:root {
+  --dark: #213643;
+  --mid: #728B96;
+  --light: #eef2f4;
+  --accent: #ed8030;
+  --text: #25333b;
+  --radius: 14px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  line-height: 1.65;
+  color: var(--text);
+  background: var(--light);
+}
+a { color: #1d7fa3; }
+a:hover { color: var(--accent); }
+.container { width: min(1040px, 92%); margin: 0 auto; }
+
+/* Hero */
+.hero {
+  color: #fff;
+  background: linear-gradient(135deg, var(--dark) 0%, #2f5266 60%, var(--mid) 100%);
+  padding: 3.5rem 0 4.5rem;
+}
+.hero .container { display: flex; align-items: center; gap: 2rem; flex-wrap: wrap; }
+.avatar {
+  flex: 0 0 auto;
+  width: 132px; height: 132px;
+  border-radius: 50%;
+  display: grid; place-items: center;
+  font-size: 2.6rem; font-weight: 700; letter-spacing: 2px;
+  color: var(--dark);
+  background: linear-gradient(135deg, #ffd9b8, var(--accent));
+  border: 5px solid rgba(255,255,255,.65);
+  box-shadow: 0 8px 24px rgba(0,0,0,.3);
+}
+.hero h1 { margin: 0 0 .3rem; font-size: 2.1rem; }
+.hero p { margin: 0 0 .9rem; opacity: .92; max-width: 56ch; }
+.badge {
+  display: inline-block;
+  margin: 0 .4rem .4rem 0;
+  padding: .25rem .8rem;
+  border-radius: 999px;
+  background: rgba(255,255,255,.16);
+  font-size: .9rem;
+}
+.btn {
+  display: inline-block;
+  padding: .6rem 1.2rem;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform .15s, box-shadow .15s, background .15s;
+}
+.btn:hover { background: #d96f20; color: #fff; transform: translateY(-2px); box-shadow: 0 6px 14px rgba(0,0,0,.25); }
+.btn.ghost { background: transparent; border: 2px solid rgba(255,255,255,.7); }
+.btn.ghost:hover { background: rgba(255,255,255,.15); }
+
+/* Sections */
+main { margin-top: -2.2rem; padding-bottom: 3rem; }
+.panel {
+  background: #fff;
+  border-radius: var(--radius);
+  padding: 1.6rem 1.8rem;
+  margin-bottom: 1.6rem;
+  box-shadow: 0 4px 18px rgba(33,54,67,.09);
+}
+.panel h2 {
+  margin: 0 0 1rem;
+  font-size: 1.4rem;
+  color: var(--dark);
+  padding-bottom: .4rem;
+  border-bottom: 3px solid var(--accent);
+  display: inline-block;
+}
+.info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: .9rem; }
+.info-grid div { background: var(--light); border-radius: 10px; padding: .7rem 1rem; }
+.info-grid dt { font-size: .78rem; text-transform: uppercase; letter-spacing: .08em; color: var(--mid); }
+.info-grid dd { margin: 0; font-weight: 600; word-break: break-word; }
+
+/* Exercise groups */
+.group { margin-bottom: 1.4rem; }
+.group h3 { margin: 0; color: var(--dark); }
+.group .sub { margin: 0 0 .7rem; color: var(--mid); font-size: .95rem; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: .9rem; }
+.card {
+  display: block;
+  text-decoration: none;
+  color: var(--text);
+  background: #fff;
+  border: 1px solid #dbe3e7;
+  border-left: 5px solid var(--accent);
+  border-radius: 10px;
+  padding: .9rem 1rem;
+  transition: transform .15s, box-shadow .15s;
+}
+.card:hover { transform: translateY(-4px); box-shadow: 0 8px 18px rgba(33,54,67,.18); color: var(--text); }
+.card strong { display: block; color: var(--dark); }
+.card span { font-size: .9rem; color: #52646d; }
+
+/* Knowledge list */
+.skills { list-style: none; padding: 0; margin: 0; display: grid; gap: .8rem; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); }
+.skills li { padding: .9rem 1rem .9rem 3rem; position: relative; background: var(--light); border-radius: 10px; }
+.skills li::before {
+  content: "✓";
+  position: absolute; left: .9rem; top: .9rem;
+  width: 1.5rem; height: 1.5rem; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--accent); color: #fff; font-weight: 700; font-size: .85rem;
+}
+.reflection p { text-align: justify; text-indent: 1.5em; margin: 0 0 .8rem; }
+.reflection p:first-of-type::first-letter { font-size: 1.4em; font-weight: 700; color: var(--accent); }
+.back { display: inline-block; margin-bottom: 1rem; font-weight: 600; }
+
+footer { background: var(--dark); color: #cfd9de; text-align: center; padding: 1.4rem 0; font-size: .92rem; }
+footer a { color: #ffd0a8; }
+
+/* Responsive */
+@media (max-width: 700px) {
+  .hero { padding: 2.2rem 0 3.5rem; text-align: center; }
+  .hero .container { justify-content: center; }
+  .hero h1 { font-size: 1.6rem; }
+  .panel { padding: 1.2rem 1.1rem; }
+}
