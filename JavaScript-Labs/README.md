@@ -25,7 +25,6 @@ JavaScript-Labs/
   README.md
   css/style.css       css của trang chủ và trang từng Lab
   js/main.js          js của trang chủ (giỏ hàng mẫu, kiểm tra form, mở/đóng mục)
-  images/avatar.jpg
   Lab08/              Exercise 8.1 - 8.11
     index.html
     css/ js/ images/ flags/
