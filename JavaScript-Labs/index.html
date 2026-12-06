@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JavaScript Labs - Lê Văn Anh Tài</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<section class="hero">
+  <div class="hero-in">
+    <img class="avatar" src="images/avatar.jpg" alt="Ảnh đại diện của Lê Văn Anh Tài">
+    <div>
+      <h1>Lê Văn Anh Tài</h1>
+      <p>Bài thực hành JavaScript (Lab 08, 09, 10) - môn Phát triển ứng dụng thương mại điện tử</p>
+      <p>
+        <span class="tag">MSSV: 88242020351</span>
+        <span class="tag">Lớp học phần: 26C3INF50902701</span>
+      </p>
+      <p>GitHub: <a href="https://github.com/revilo-lgtm">github.com/revilo-lgtm</a></p>
+      <a class="btn" href="#cac-lab">Xem các Lab</a>
+      <a class="btn alt" href="https://github.com/revilo-lgtm/ecommerce-ui-improvement/tree/main/JavaScript-Labs">Mã nguồn trên GitHub</a>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+  <h2>Thông tin sinh viên</h2>
+  <div class="info">
+    <div><span>Họ và tên</span>Lê Văn Anh Tài</div>
+    <div><span>Mã số sinh viên</span>88242020351</div>
+    <div><span>Lớp học phần</span>26C3INF50902701 - Phát triển ứng dụng TMĐT</div>
+    <div><span>GitHub cá nhân</span><a href="https://github.com/revilo-lgtm">github.com/revilo-lgtm</a></div>
+  </div>
+
+  <h2>Giới thiệu</h2>
+  <p>Ba bài Lab này nằm trong chương JavaScript của môn học. Mục tiêu là làm quen với ngôn ngữ, sau đó dùng DOM, sự kiện
+  và jQuery để làm cho trang web phản hồi theo thao tác của người dùng. Trong một website bán hàng, HTML và CSS chỉ
+  hiển thị nội dung, còn JavaScript lo phần kiểm tra form, cập nhật giỏ hàng, hiệu ứng và lấy dữ liệu từ máy chủ mà không
+  cần tải lại trang.</p>
+
+  <h2 id="cac-lab">Các bài Lab</h2>
+  <div class="labs">
+      <div class="card">
+        <h3>Lab 08</h3>
+        <strong>JavaScript 1: Language Foundations</strong>
+        <p>Phần làm quen với ngôn ngữ: cách nhúng JavaScript vào trang, biến, kiểu dữ liệu, mảng, hàm và đối tượng. Phần lớn kết quả được in ra bằng document.write.</p>
+        <a class="btn" href="Lab08/index.html">Vào Lab 08</a>
+      </div>
+      <div class="card">
+        <h3>Lab 09</h3>
+        <strong>JavaScript 2: DOM and Events</strong>
+        <p>Phần làm việc với DOM và sự kiện: chọn phần tử, đọc và sửa nội dung, tạo hoặc xóa phần tử, bắt sự kiện chuột, load và submit của form.</p>
+        <a class="btn" href="Lab09/index.html">Vào Lab 09</a>
+      </div>
+      <div class="card">
+        <h3>Lab 10</h3>
+        <strong>JavaScript 3: jQuery</strong>
+        <p>Phần dùng thư viện jQuery: bộ chọn, sự kiện, chèn phần tử, hiệu ứng, animate và gọi dịch vụ web bằng $.get.</p>
+        <a class="btn" href="Lab10/index.html">Vào Lab 10</a>
+      </div>
+  </div>
+
+  <h2>Những gì đã học được</h2>
+    <div class="learn">
+      <button type="button">Lab 08 - Language Foundations</button>
+      <div class="body">
+        <ul>
+          <li>Có ba cách đưa JavaScript vào trang: nhúng trong thẻ script, tách ra file .js và dùng noscript cho trình duyệt tắt JS.</li>
+          <li>Dùng console.log, warn, error để xem giá trị biến và tìm lỗi chính tả.</li>
+          <li>String, Date, Math là các đối tượng có sẵn. So sánh == và === cho kết quả khác nhau với String object.</li>
+          <li>Mảng có push, unshift, vòng lặp for để in bảng. Hàm có tham số, giá trị trả về, biến toàn cục và cục bộ.</li>
+          <li>Hàm cũng là đối tượng nên truyền được làm tham số. Đối tượng tạo bằng new Object, object literal hoặc constructor.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="learn">
+      <button type="button">Lab 09 - DOM and Events</button>
+      <div class="body">
+        <ul>
+          <li>Chọn phần tử bằng getElementById, getElementsByClassName, querySelector và querySelectorAll.</li>
+          <li>Đổi nội dung bằng innerHTML, innerText, đổi thuộc tính và style của phần tử.</li>
+          <li>Tạo phần tử mới bằng createElement rồi appendChild, xóa bằng removeChild.</li>
+          <li>Gắn sự kiện bằng addEventListener cho click, mouseover, mouseout, load, focus, blur và submit.</li>
+          <li>Kiểm tra form: duyệt các ô nhập, ô nào trống thì chặn submit bằng preventDefault và báo lỗi trong trang.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="learn">
+      <button type="button">Lab 10 - jQuery</button>
+      <div class="body">
+        <ul>
+          <li>Nạp jQuery từ CDN, nếu không tải được thì dùng bản lưu trong thư mục js.</li>
+          <li>Dùng $() để chọn phần tử, gọi html(), val(), attr(), css() mà không cần viết vòng lặp.</li>
+          <li>Bắt sự kiện bằng click, on, off. Chèn phần tử bằng after, before, append, prepend.</li>
+          <li>Hiệu ứng fade, slide và animate nhiều thuộc tính, có thể nối nhiều animate chạy liên tiếp.</li>
+          <li>Gọi dịch vụ web bằng $.get, xử lý kết quả với done, fail, always của đối tượng jqXHR.</li>
+        </ul>
+      </div>
+    </div>
+
+  <h2>Thử nhanh một chút JavaScript</h2>
+  <div class="demo">
+    <p>Giỏ hàng mẫu (viết bằng JavaScript thuần, giống Exercise 8.9 và 9.4): đổi số lượng thì tổng tiền tự tính lại.</p>
+    <table>
+      <tr><th>Sản phẩm</th><th>Đơn giá</th><th>Số lượng</th><th>Thành tiền</th></tr>
+      <tr><td>Áo thun</td><td>150.000 đ</td><td><input class="sl" type="number" min="0" value="1"></td><td id="tt0"></td></tr>
+      <tr><td>Nón lưỡi trai</td><td>89.000 đ</td><td><input class="sl" type="number" min="0" value="2"></td><td id="tt1"></td></tr>
+      <tr><td>Balo</td><td>235.000 đ</td><td><input class="sl" type="number" min="0" value="1"></td><td id="tt2"></td></tr>
+    </table>
+    <p class="total">Tổng cộng: <span id="tong"></span></p>
+
+    <form id="formTin" novalidate>
+      <p>Đăng ký nhận tin khuyến mãi (kiểm tra dữ liệu như Exercise 9.8):</p>
+      <p><input type="text" id="hoten" placeholder="Họ và tên"></p>
+      <p><input type="email" id="mail" placeholder="Email"></p>
+      <p><button type="submit">Đăng ký</button> <span id="kq"></span></p>
+    </form>
+  </div>
+
+  <h2>Tự đánh giá</h2>
+  <p class="self">Qua ba bài Lab, sinh viên hiểu được cách JavaScript chạy trong trang web: khai báo biến, viết hàm, làm việc với mảng và đối tượng, sau đó dùng DOM và sự kiện để đổi giao diện khi người dùng thao tác. Lab 09 hữu ích nhất vì Exercise 9.8 kiểm tra form, có thể dùng ngay cho trang đăng ký hoặc thanh toán. Lab 08 khó nhất ở phần hàm là đối tượng và truyền hàm làm tham số, phải đọc lại vài lần mới hiểu. Với website thương mại điện tử, những kiến thức này dùng để kiểm tra dữ liệu biểu mẫu, tính tổng tiền giỏ hàng, hiện ảnh sản phẩm lớn khi rê chuột và lấy danh sách từ máy chủ bằng jQuery. Sinh viên cần luyện thêm việc bắt lỗi khi gọi dịch vụ bên ngoài và viết code gọn hơn.</p>
+</main>
+
+<footer class="foot">Lê Văn Anh Tài - MSSV 88242020351 - 26C3INF50902701<br>
+<a href="README.md">README</a></footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
