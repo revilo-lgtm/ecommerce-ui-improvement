@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS nâng cao - Lê Văn Anh Tài</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<section class="hero">
+  <div class="hero-in">
+    <div class="avatar" aria-label="Chữ cái đầu tên Lê Văn Anh Tài">LT</div>
+    <div>
+      <h1>Lê Văn Anh Tài</h1>
+      <p>Bài thực hành CSS nâng cao (Lab 07: Advanced CSS - Layout) - môn Phát triển ứng dụng thương mại điện tử</p>
+      <p>
+        <span class="tag">MSSV: 88242020351</span>
+        <span class="tag">Lớp học phần: 26C3INF50902701</span>
+      </p>
+      <p>GitHub: <a href="https://github.com/revilo-lgtm">github.com/revilo-lgtm</a></p>
+      <a class="btn" href="#exercise">Xem các Exercise</a>
+      <a class="btn alt" href="https://github.com/revilo-lgtm/ecommerce-ui-improvement/tree/main/CSS-NangCao">Mã nguồn trên GitHub</a>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+  <h2>Thông tin sinh viên</h2>
+  <div class="info">
+    <div><span>Họ và tên</span>Lê Văn Anh Tài</div>
+    <div><span>Mã số sinh viên</span>88242020351</div>
+    <div><span>Lớp học phần</span>26C3INF50902701 - Phát triển ứng dụng TMĐT</div>
+    <div><span>GitHub cá nhân</span><a href="https://github.com/revilo-lgtm">github.com/revilo-lgtm</a></div>
+  </div>
+
+  <h2>Giới thiệu</h2>
+  <p>Lab 07 thuộc chương CSS nâng cao của môn học. Mục tiêu là biết đưa phần tử ra khỏi dòng chảy bình thường của trang bằng positioning và float, dựng bố cục nhiều cột, làm giao diện thay đổi theo kích thước màn hình và dùng Bootstrap để dựng layout nhanh hơn. Với một website bán hàng, những kỹ thuật này quyết định trang danh mục sản phẩm, menu điều hướng, banner và thẻ sản phẩm có đẹp và dùng được trên cả máy tính lẫn điện thoại hay không.</p>
+
+  <h2 id="exercise">Các Exercise</h2>
+  <p><a href="Lab07/index.html">Xem danh sách đầy đủ 19 Exercise của Lab 07</a></p>
+  <div class="labs">
+      <div class="card">
+        <h3>Exercise 7.1 - 7.4</h3>
+        <strong>Document flow, positioning, z-index</strong>
+        <p>Điều khiển cách phần tử hiển thị và chồng lớp.</p>
+        <p class="links"><a href="Lab07/Exercise01/lab07-exercise01.html">7.1</a> <a href="Lab07/Exercise02/lab07-exercise02.html">7.2</a> <a href="Lab07/Exercise03/lab07-exercise03.html">7.3</a> <a href="Lab07/Exercise04/lab07-exercise04.html">7.4</a> </p>
+      </div>
+      <div class="card">
+        <h3>Exercise 7.5 - 7.9</h3>
+        <strong>Float, clear và positioning</strong>
+        <p>Bố trí phần tử trôi và xử lý nội dung bao quanh.</p>
+        <p class="links"><a href="Lab07/Exercise05/lab07-exercise05.html">7.5</a> <a href="Lab07/Exercise06/lab07-exercise06.html">7.6</a> <a href="Lab07/Exercise07/lab07-exercise07.html">7.7</a> <a href="Lab07/Exercise08/lab07-exercise08.html">7.8</a> <a href="Lab07/Exercise09/lab07-exercise09.html">7.9</a> </p>
+      </div>
+      <div class="card">
+        <h3>Exercise 7.10 - 7.13</h3>
+        <strong>Multi-column layout, responsive design, viewport</strong>
+        <p>Bố cục nhiều cột và giao diện co giãn theo màn hình.</p>
+        <p class="links"><a href="Lab07/Exercise10/lab07-exercise10.html">7.10</a> <a href="Lab07/Exercise11/lab07-exercise11.html">7.11</a> <a href="Lab07/Exercise12/lab07-exercise12.html">7.12</a> <a href="Lab07/Exercise13/lab07-exercise13.html">7.13</a> </p>
+      </div>
+      <div class="card">
+        <h3>Exercise 7.14 - 7.18</h3>
+        <strong>Transforms, transitions, filters, animations</strong>
+        <p>Các hiệu ứng CSS3 khi rê chuột và chuyển động.</p>
+        <p class="links"><a href="Lab07/Exercise14/lab07-exercise14.html">7.14</a> <a href="Lab07/Exercise15/lab07-exercise15.html">7.15</a> <a href="Lab07/Exercise16/lab07-exercise16.html">7.16</a> <a href="Lab07/Exercise17/lab07-exercise17.html">7.17</a> <a href="Lab07/Exercise18/lab07-exercise18.html">7.18</a> </p>
+      </div>
+      <div class="card">
+        <h3>Exercise 7.19</h3>
+        <strong>Bootstrap grid system</strong>
+        <p>Dựng bố cục nhanh bằng lưới 12 cột của Bootstrap.</p>
+        <p class="links"><a href="Lab07/Exercise19/lab07-exercise19.html">7.19</a> </p>
+      </div>
+  </div>
+
+  <h2>Những gì đã học được</h2>
+    <div class="learn">
+      <button type="button">Document flow, định vị và xếp lớp</button>
+      <div class="body">
+        <ul>
+          <li>display đổi cách một phần tử hiển thị: inline, block hoặc inline-block.</li>
+          <li>position relative giữ nguyên chỗ cũ của phần tử, còn absolute lấy phần tử ra khỏi luồng và tính vị trí theo phần tử cha gần nhất có position.</li>
+          <li>z-index chỉ có tác dụng với phần tử đã được định vị, và phần tử con bị giới hạn trong lớp của phần tử cha.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="learn">
+      <button type="button">Float, clear và bố cục nhiều cột</button>
+      <div class="body">
+        <ul>
+          <li>float đẩy phần tử sang trái hoặc phải, chữ chảy xung quanh. Phần tử float phải có width.</li>
+          <li>clear dùng để ngắt, không cho phần tử sau chạy lên cạnh phần tử float.</li>
+          <li>Bố cục hai cột làm bằng margin kết hợp float, bố cục ba cột làm bằng position absolute trong một khung có position relative.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="learn">
+      <button type="button">Responsive: media queries và viewport</button>
+      <div class="body">
+        <ul>
+          <li>Tách hai file CSS cho desktop và mobile rồi gắn bằng thuộc tính media trong thẻ link.</li>
+          <li>Thẻ meta viewport giúp trang hiển thị đúng khung trên điện thoại.</li>
+          <li>Trên màn hình nhỏ có thể ẩn danh sách menu và hiện ô select thay thế.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="learn">
+      <button type="button">Hiệu ứng: transform, transition, filter, animation</button>
+      <div class="body">
+        <ul>
+          <li>transform xoay, nghiêng, dịch chuyển và phóng to thu nhỏ phần tử.</li>
+          <li>transition làm thuộc tính đổi từ từ khi rê chuột, cần có giá trị trạng thái hover để chuyển tới.</li>
+          <li>filter chỉnh ảnh (xám, mờ, đảo màu, sepia...), animation dùng @keyframes để chuyển động nhiều bước.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="learn">
+      <button type="button">Bootstrap grid system</button>
+      <div class="body">
+        <ul>
+          <li>Lưới 12 cột: các cột trong một row cộng lại bằng 12, tự xếp chồng khi màn hình hẹp.</li>
+          <li>Có sẵn navbar, panel, list-group, jumbotron, button và cho phép lồng row bên trong cột.</li>
+        </ul>
+      </div>
+    </div>
+
+  <h2>Tự đánh giá</h2>
+  <p class="self">Qua Lab 07, sinh viên nắm được các kỹ thuật bố trí giao diện mà không cần dùng bảng: định vị relative và absolute, z-index, float kèm clear, bố cục hai và ba cột, media queries và Bootstrap grid. Exercise 7.4 về z-index khó nhất vì figcaption nằm trong figure nên đổi z-index của figure không đưa nó lên trên như dự đoán, phải đọc lại phần xếp lớp mới hiểu. Exercise 7.19 hữu ích nhất vì chỉ vài class Bootstrap đã dựng được thanh menu, cột danh mục và lưới sản phẩm, rất giống trang bán hàng. Với website thương mại điện tử, media queries giúp menu và lưới sản phẩm đổi theo màn hình điện thoại, còn transition và transform dùng cho hiệu ứng khi rê chuột lên thẻ sản phẩm. Sinh viên cần luyện thêm flexbox và grid để bố cục gọn hơn.</p>
+</main>
+
+<footer class="foot">Lê Văn Anh Tài - MSSV 88242020351 - 26C3INF50902701<br>
+<a href="README.md">README</a></footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
