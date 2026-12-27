@@ -1,0 +1,12 @@
+bin/
+obj/
+publish/
+publish.zip
+.vs/
+*.user
+app.db*
+appsettings.json
+appsettings.Development.json
+!appsettings.example.json
+SourceCode/*/wwwroot/images/*
+!SourceCode/*/wwwroot/images/no-image.jpg
